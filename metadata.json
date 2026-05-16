@@ -1,0 +1,6 @@
+{
+  "name": "Nürburgring Live Timing",
+  "description": "Real-time race dashboard for Nürburgring endurance events featuring live leaderboard, track status, and sector analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
